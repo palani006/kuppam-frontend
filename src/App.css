@@ -1,0 +1,14 @@
+.name {
+  background-color: azure;
+}
+.StudentCard {
+  color: red;
+}
+.sma-student-card-stydent-name {
+  color: blue;
+}
+.login-sigin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
